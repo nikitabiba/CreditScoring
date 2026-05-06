@@ -99,9 +99,8 @@ main.ipynb
 
 ```
 ├── data/               # данные
-├── notebooks/         # ноутбуки (EDA, обучение)
-├── models/            # сохранённые модели
-├── src/               # вспомогательный код
+├── code/               # основной jupyter notebook
+├── models/             # сохранённые модели
 ├── requirements.txt
 └── README.md
 ```
